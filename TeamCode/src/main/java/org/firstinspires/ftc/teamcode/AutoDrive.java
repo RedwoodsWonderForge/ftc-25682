@@ -23,9 +23,6 @@ public class AutoDrive {
         Direction = direction;
     }
 
-    /**
-     * Describe this function...
-     */
     public void initalSetup() {
         maxDrivePower = 1;
         turn = 0;
@@ -35,9 +32,6 @@ public class AutoDrive {
 
     }
 
-    /**
-     * Describe this function...
-     */
     private void prosessInputsAndSleep(int duration) {
         // "This makes the code cleaner"??
         processDriveInputs();
@@ -50,7 +44,7 @@ public class AutoDrive {
     }
 
     /**
-     * callculates BL BR FL FR motors (Btw. Does not stop)
+     * calculates BL BR FL FR motors (Btw. Does not stop)
      */
     private void processDriveInputs() {
         turn = turn * maxDrivePower;
